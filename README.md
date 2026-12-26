@@ -6,7 +6,7 @@ MonoIcon 为 HyperOS 应用换上随壁纸配色的单色图标。可预览和�
 - [使用说明和源码](https://github.com/Jerrey-liang/MonoIcon#readme)
 - [反馈问题](https://github.com/Jerrey-liang/MonoIcon/issues)
 
-2.7.0 新增 Perfect Icons、可自定义的图标来源优先级和日语界面。HyperOS 4 支持切换深浅色时自动刷新桌面图标，也可在主页手动刷新。
+2.8.0 为开关、滑块和菜单加入液态玻璃效果。Perfect Icons 已内置，首次使用无需联网。HyperOS 4 切换深浅色后，桌面图标会更及时地更新配色。
 
 ## 安装
 
@@ -26,7 +26,7 @@ MonoIcon gives HyperOS apps monochrome icons that match your wallpaper. Preview 
 - [User guide and source](https://github.com/Jerrey-liang/MonoIcon#english)
 - [Report an issue](https://github.com/Jerrey-liang/MonoIcon/issues)
 
-Version 2.7.0 adds Perfect Icons, configurable icon source priority and a Japanese interface. On HyperOS 4, launcher icons refresh when you switch between light and dark modes. You can also refresh them manually on Home.
+Version 2.8.0 brings Liquid Glass effects to switches, sliders and menus. Perfect Icons now works offline from the first launch. On HyperOS 4, launcher icons update their colors more promptly when you switch between light and dark modes.
 
 ### Installation
 
